@@ -15,7 +15,7 @@ A lightweight Go package for scheduling HTTP API requests to execute at a specif
 ## Installation
 
 ```bash
-go get github.com/yourusername/scheduleyourapi
+go get github.com/sudo-display/scheduleyourapi
 ```
 
 ## Usage
@@ -23,7 +23,7 @@ go get github.com/yourusername/scheduleyourapi
 Import the package:
 
 ```go
-import "github.com/yourusername/scheduleyourapi"
+import "github.com/sudo-display/scheduleyourapi"
 ```
 
 ### Creating a Schedule
