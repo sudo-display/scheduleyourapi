@@ -36,7 +36,7 @@ package main
 import (
     "time"
 
-    "github.com/yourusername/scheduleyourapi"
+    "github.com/sudo-display/scheduleyourapi"
 )
 
 func main() {
@@ -142,6 +142,7 @@ The included tests cover:
 - Cancellation is supported both while waiting and during an HTTP request.
 - HTTP response status codes are printed, but non-2xx responses are not currently treated as errors.
 - The package currently uses `http.DefaultClient`.
+- the execution cannot happen if the program is stopped (however it can run in background)
 
 ## License
 
